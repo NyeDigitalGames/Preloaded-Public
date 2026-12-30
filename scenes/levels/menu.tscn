@@ -1,0 +1,77 @@
+[gd_scene format=3 uid="uid://dbgmldw1wyoes"]
+
+[ext_resource type="Script" uid="uid://02uqwrq80j1u" path="res://scenes/levels/menu.gd" id="1_oosx4"]
+[ext_resource type="AudioStream" uid="uid://7eehdagfxyl8" path="res://assets/ui_sounds/Hover.wav" id="1_tmk6g"]
+[ext_resource type="AudioStream" uid="uid://6p0gxlerbaa0" path="res://assets/sounds/universfield-dramatic-death-collapse-352720.mp3" id="2_k3l6u"]
+[ext_resource type="AudioStream" uid="uid://inqixqnsyxsa" path="res://assets/ui_sounds/Confirm.wav" id="2_oosx4"]
+[ext_resource type="AudioStream" uid="uid://dp1y2urxihjpq" path="res://assets/ui_sounds/Denied.wav" id="3_apwh8"]
+
+[node name="Menu" type="Control" unique_id=1204002549]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_oosx4")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=862271676]
+stream = ExtResource("2_k3l6u")
+max_polyphony = 20
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1400901807]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -28.5
+offset_top = -33.0
+offset_right = 28.5
+offset_bottom = 33.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Death" type="Button" parent="VBoxContainer" unique_id=1969201604]
+layout_mode = 2
+theme_override_sounds/hover_sound = ExtResource("1_tmk6g")
+theme_override_sounds/pressed_sound = ExtResource("2_oosx4")
+theme_override_sounds/pressed_disabled_sound = ExtResource("3_apwh8")
+text = "DEATH"
+
+[node name="Death2" type="Button" parent="VBoxContainer" unique_id=457084521]
+layout_mode = 2
+theme_override_sounds/hover_sound = ExtResource("1_tmk6g")
+theme_override_sounds/pressed_sound = ExtResource("2_oosx4")
+theme_override_sounds/pressed_disabled_sound = ExtResource("3_apwh8")
+text = "DEATH with Audio Manager"
+
+[node name="Music" type="Button" parent="VBoxContainer" unique_id=1182982058]
+layout_mode = 2
+theme_override_sounds/hover_sound = ExtResource("1_tmk6g")
+theme_override_sounds/pressed_sound = ExtResource("2_oosx4")
+theme_override_sounds/pressed_disabled_sound = ExtResource("3_apwh8")
+text = "Music"
+
+[node name="Music2" type="Button" parent="VBoxContainer" unique_id=1593391875]
+layout_mode = 2
+theme_override_sounds/hover_sound = ExtResource("1_tmk6g")
+theme_override_sounds/pressed_sound = ExtResource("2_oosx4")
+theme_override_sounds/pressed_disabled_sound = ExtResource("3_apwh8")
+text = "Stop Music"
+
+[node name="Duck" type="Button" parent="VBoxContainer" unique_id=1993128039]
+layout_mode = 2
+theme_override_sounds/hover_sound = ExtResource("1_tmk6g")
+theme_override_sounds/pressed_sound = ExtResource("2_oosx4")
+theme_override_sounds/pressed_disabled_sound = ExtResource("3_apwh8")
+text = "DUCK!"
+
+[node name="Explode" type="Button" parent="VBoxContainer" unique_id=2021330250]
+layout_mode = 2
+theme_override_sounds/hover_sound = ExtResource("1_tmk6g")
+theme_override_sounds/pressed_sound = ExtResource("2_oosx4")
+theme_override_sounds/pressed_disabled_sound = ExtResource("3_apwh8")
+disabled = true
+text = "EXPLODE"

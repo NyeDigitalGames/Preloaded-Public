@@ -14,6 +14,11 @@ config/name="Preloaded"
 config/features=PackedStringArray("4.8", "GL Compatibility")
 config/icon="res://icon.svg"
 
+[audio]
+
+buses/default_bus_layout="uid://dfh5ydswff7aw"
+buses/gui_theme_bus=&"UI"
+
 [autoload]
 
 AudioManager="*uid://cdf3mvv5f3825"
